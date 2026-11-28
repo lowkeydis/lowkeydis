@@ -1,17 +1,16 @@
 ### Siddharth Mahar
 
-Undergraduate Student in **Biological Sciences and Bioengineering (BSBE)** at **IIT Kanpur**
+Third Year Undergraduate, Department of Biological Sciences and Bioengineering (**BSBE**) — **IIT Kanpur**
 
-I build machine learning models, quantitative finance pipelines, and modern web applications. My work spans computer vision, statistical modeling, algorithmic trading, and full-stack frontend engineering.
+I build machine learning pipelines, quantitative finance models, systems software in C, and modern web applications.
 
 ---
 
-### Technical Stack
+### Technical Skills
 
-- **Languages:** Python, R, JavaScript, Swift, Shell
-- **ML & Data:** PyTorch / Deep Learning, Jupyter Notebook, Pandas, NumPy, NLTK / VADER, Bayesian Modeling
-- **Web & App:** React 19, Vite, Tailwind CSS, Framer Motion, SwiftUI
-- **Tools:** Git, GitHub, Vercel, Docker
+- **Languages:** C, C++, Python, R, JavaScript, HTML, CSS, SQL, Swift
+- **ML & Data:** NumPy, Pandas, Scikit-Learn, XGBoost, OpenCV, Matplotlib, Seaborn, PyTorch, NLTK
+- **Web & Tools:** React 19, Vite, Tailwind CSS, Framer Motion, Git, Docker, LaTeX, Vercel
 
 ---
 
@@ -19,11 +18,15 @@ I build machine learning models, quantitative finance pipelines, and modern web 
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| [**Finoptix**](https://github.com/lowkeydis/Finoptix) | Algorithmic trading & portfolio backtesting (FAC Summer Project '25) | Python, Jupyter, Pandas |
-| [**Deepfake-Detection**](https://github.com/lowkeydis/Deepfake-Detection) | Deepfake video/image detection & perturbation evaluation (EE656) | Python, Jupyter, Deep Learning |
-| [**vrumo**](https://github.com/lowkeydis/vrumo) | Modern web application with responsive UI & animations | React 19, Vite, Tailwind CSS |
-| [**CGS698C-Bayesian-Models**](https://github.com/lowkeydis/CGS698C-Bayesian-Models) | Bayesian cognitive modeling & statistical inference (CGS698C) | R, Bayesian Statistics |
-| [**PolitiPulse**](https://github.com/lowkeydis/PolitiPulse) | Public policy sentiment analysis & approval index (PPOC, IIT Kanpur) | Python, NLTK, Streamlit |
+| [**Lumina-dit**](https://github.com/lowkeydis/Lumina-dit) | Zero-dependency terminal text editor with VT100 renderer & syntax highlighting | C |
+| [**DNN-EEA**](https://github.com/lowkeydis/DNN-EEA) | 95% weight pruning, 16-bit quantization & CSR compression on MNIST | Python, NumPy, SciPy |
+| [**Deepfake-Detection**](https://github.com/lowkeydis/Deepfake-Detection) | EfficientNet-B0 & MTCNN deepfake classifier (0.9588 AUC on Celeb-DF) | Python, PyTorch, OpenCV |
+| [**Finoptix**](https://github.com/lowkeydis/Finoptix) | S&P 500 portfolio optimization (Fama-French, XGBoost, LSTM, ARIMA) | Python, Pandas, Scikit-Learn |
+| [**CGS698C-Bayesian-Models**](https://github.com/lowkeydis/CGS698C-Bayesian-Models) | Non-analytical Bayesian inference & Metropolis-Hastings MCMC | R |
+| [**vrumo**](https://github.com/lowkeydis/vrumo) | Automotive aftercare platform (Founder's Office startup project) | React 19, Vite, Tailwind CSS |
+| [**PolitiPulse**](https://github.com/lowkeydis/PolitiPulse) | NLP policy sentiment analysis & Policy Approval Index (PPOC, IIT Kanpur) | Python, NLTK, Streamlit |
+| [**Data-Analytics**](https://github.com/lowkeydis/Data-Analytics) | End-to-end EDA, preprocessing, regression & classification pipelines | Python, Scikit-Learn |
+| [**MBA631**](https://github.com/lowkeydis/MBA631) | Market analysis & strategic repositioning of Milton | Strategy, Analytics |
 
 ---
 
@@ -35,5 +38,6 @@ I build machine learning models, quantitative finance pipelines, and modern web 
 
 ### Contact
 
+- **Email:** msiddharth24@iitk.ac.in
 - **GitHub:** [github.com/lowkeydis](https://github.com/lowkeydis)
 - **Institution:** Indian Institute of Technology Kanpur (IIT Kanpur)
